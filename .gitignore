@@ -361,3 +361,7 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+# 04_01 (Novice) のビルド出力・自動コピーされるリソース
+Generated/
+**/NoviceResources/
+imgui.ini
